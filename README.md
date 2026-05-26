@@ -1,2 +1,2 @@
 # apnacollege-demo
-Author: Harsh Saxena
+Author: Harsh Ramprakash Saxena
